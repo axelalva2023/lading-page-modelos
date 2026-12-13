@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <title>Lading page Modelos</title>
+</head>
+<body>
+    <header>
+        <img src="./img/logo.webp" alt="logo-pagina" width="120px">
+        <input type="checkbox" id="boton" name="boton">
+        <label for="boton" class="hambur"><i class="fa-solid fa-bars-staggered"></i></label>
+        <nav>
+            <ul class="menu-navegacion">
+                <li class="cerrar"><label for="boton"><i class="fa-solid fa-x"></i></label></i></li>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <h1 id="parrafo"></h1>
+            <a href="#contacto">REGISTRARSE</a>
+        </section>
+        <section class="nosotros" id="nosotros">
+            <div>
+                <img src="./img/nosotros.webp" alt="foto-nosotros" width="350px">
+            </div>
+            <div class="parrafo">
+                <h2>NOSOTROS:</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dicta excepturi iste dolorem iure aliquid numquam incidunt sequi reprehenderit, eos dolores dolor dolorum deserunt consectetur blanditiis accusamus rerum vel voluptatum fugiat!   </p>
+            </div>
+        </section>
+        <section class="servicios" id="servicios">
+            <div>
+                <img src="./img/servicios.webp" alt="foto-servicios" width="350px">
+            </div>
+            <div class="parrafo">
+                <h2>SERVICIOS:</h2>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dicta excepturi iste dolorem iure aliquid numquam incidunt sequi reprehenderit, eos dolores dolor dolorum deserunt consectetur blanditiis accusamus rerum vel voluptatum fugiat!   </p>
+            </div>
+        </section>
+        <section class="testimonios" id="testimonios">
+            <h3 class="separador">TESTIMONIOS:</h3>
+            <div class="contenedor-global-testimonios">
+                <div>
+                    <p class="comentario">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatum doloribus rem, cumque ex deleniti impedit quod ducimus eveniet quaerat, ipsam autem maiores vel non laboriosam blanditiis. Numquam ad nulla odit?</p>
+                    <img src="./img/testimonio1.webp" alt="foto-persona" width="200px">
+                    <strong><p>Gustavo Gomez</p></strong>
+                    <p>Gerente</p>
+                </div>
+                <div>
+                    <p class="comentario">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Possimus dolor voluptas unde a eaque nihil similique quis ab est facilis totam, minus dolore, molestias voluptatem ex eos repudiandae veritatis dolorum!</p>
+                    <img src="./img/testimonio2.webp" alt="foto-persona" width="200px">
+                    <strong><p>Patricia Sosa</p></strong>
+                    <p>Asistente</p>
+                </div>
+                <div>
+                    <p class="comentario">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur veniam facere, tempore porro ducimus cumque architecto dolorem suscipit explicabo eveniet, rerum, aut incidunt? Quo veniam quaerat ratione id officia temporibus!</p>
+                    <img src="./img/testimonio3.webp" alt="foto-persona" width="200px">
+                    <strong><p>Felipe Fort</p></strong>
+                    <p>Fotografo</p>
+                </div>
+            </div>
+        </section>
+        <section class="contacto" id="contacto">
+            <h3 class="separador">CONTACTO:</h3>
+            <div class="contenedor-global-contacto">
+                <div class="formu">
+                    <form id="formulario" class="modo-claro">
+                        <h4>Registrese:</h4>
+                        <div>
+                            <label for="nombre">Ingrese su nombre:</label><input type="text" id="nombre" name="nombre" placeholder="Pepito">
+                        </div>
+                        <div>
+                            <label for="apellido">Ingrese su apellido:</label><input type="text" id="apellido" name="apellido" placeholder="Cascardo">
+                        </div>
+                        <div>
+                            <label for="correo">Ingrese su email:</label><input type="email" id="correo" name="correo" placeholder="pepito@gmail.com">
+                        </div>
+                        <div>
+                            <label for="producto">Ingrese un producto:</label><select name="producto" id="producto">
+                                <option value="Bebidas">Bebidas</option>
+                                <option value="Verduleria">Verduleria</option>
+                                <option value="Electronica">Electronica</option>
+                            </select>
+                        </div>
+                        <div>
+                            <input type="submit" value="Enviar datos">
+                            <input type="button" value="Modo oscuro" id="botonModo">
+                        </div>
+                    </form>
+                </div>
+                <div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d820.8705989107793!2d-58.382421052749066!3d-34.61724793325133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb4a694ab7c1%3A0x576643d06c9ed774!2sEl%20rancherito!5e0!3m2!1ses-419!2sar!4v1764795609459!5m2!1ses-419!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="./img/logo.webp" alt="foto-logo" width="120px">
+        <div>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <p>Todos los derechos reservados &copy; 2026</p>
+        </div>
+    </footer>
+
+
+    <script src="./js/main.js"></script>
+</body>
+</html>
