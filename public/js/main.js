@@ -39,7 +39,7 @@ form.addEventListener("submit", (e) =>{
     correo: inputCorreo.value,
     producto: inputProducto.value
 }
-    fetch("http://localhost:3000/formulario", {
+    fetch("https://lading-page-modelos.onrender.com/formulario", {
         method: "POST",
         headers:{
                 "Content-Type": "application/json"
